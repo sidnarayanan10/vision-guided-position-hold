@@ -3,7 +3,7 @@
 
 const int STEPS_PER_REV = 2048;
 // Stepper IN1=8, IN2=12, IN3=10, IN4=11 (keeps pin 9 free for the servo)
-Stepper myStepper(STEPS_PER_REV, 8, 12, 10, 11);
+Stepper myStepper(STEPS_PER_REV, 8, 10, 12, 11);
 
 Servo myServo;
 const int SERVO_PIN = 9;
