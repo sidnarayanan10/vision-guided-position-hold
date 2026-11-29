@@ -8,12 +8,12 @@ import serial
 PORT = "COM11"
 BAUD = 115200
 
-# iPad camera stream
+# Phone camera stream
 STREAM_URL = "http://192.168.68.65:8080/video"
 
-# Green marker detection
-lower_green = np.array([35, 80, 80])
-upper_green = np.array([85, 255, 255])
+# Color marker detection
+lower_green = np.array([46, 144, 80])
+upper_green = np.array([179, 255, 255])
 
 arduino = None
 cap = None
